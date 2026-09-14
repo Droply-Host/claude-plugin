@@ -1,0 +1,13 @@
+{
+  "name": "droply",
+  "owner": {
+    "name": "Droply"
+  },
+  "plugins": [
+    {
+      "name": "droply",
+      "source": "./",
+      "description": "Build static sites that publish cleanly and put them live on Droply over MCP."
+    }
+  ]
+}

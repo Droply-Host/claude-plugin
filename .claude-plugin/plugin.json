@@ -1,0 +1,9 @@
+{
+  "name": "droply",
+  "version": "1.0.0",
+  "description": "Publish static websites to Droply from Claude Code: a skill for building sites that publish cleanly, and the Droply MCP server to put them live.",
+  "author": {
+    "name": "Droply"
+  },
+  "homepage": "https://droply.host/mcp-server"
+}
