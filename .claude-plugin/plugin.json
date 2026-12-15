@@ -1,7 +1,7 @@
 {
   "name": "droply-host",
   "displayName": "Droply Host",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Publish static websites to Droply Host from Claude: a skill for building sites that publish cleanly, and the Droply Host MCP server to put them live and change them later at the same address.",
   "author": {
     "name": "Droply Host",
@@ -19,7 +19,7 @@
     "deploy",
     "mcp"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://droply.host/docs/integrations/claude",
   "supportUrl": "https://droply.host/support",
   "privacyPolicyUrl": "https://droply.host/legal/privacy",
