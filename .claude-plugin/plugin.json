@@ -1,9 +1,27 @@
 {
-  "name": "droply",
-  "version": "1.0.0",
-  "description": "Publish static websites to Droply from Claude Code: a skill for building sites that publish cleanly, and the Droply MCP server to put them live.",
+  "name": "droply-host",
+  "displayName": "Droply Host",
+  "version": "1.1.0",
+  "description": "Publish static websites to Droply Host from Claude: a skill for building sites that publish cleanly, and the Droply Host MCP server to put them live and change them later at the same address.",
   "author": {
-    "name": "Droply"
+    "name": "Droply Host",
+    "email": "support@droply.host",
+    "url": "https://droply.host"
   },
-  "homepage": "https://droply.host/mcp-server"
+  "homepage": "https://droply.host/mcp-server",
+  "repository": "https://github.com/droply-host/claude-plugin",
+  "keywords": [
+    "hosting",
+    "static site",
+    "html",
+    "publish",
+    "website",
+    "deploy",
+    "mcp"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://droply.host/docs/integrations/claude",
+  "supportUrl": "https://droply.host/support",
+  "privacyPolicyUrl": "https://droply.host/legal/privacy",
+  "termsOfServiceUrl": "https://droply.host/legal/terms"
 }

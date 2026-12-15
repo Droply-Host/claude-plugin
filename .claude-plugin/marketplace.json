@@ -1,13 +1,15 @@
 {
-  "name": "droply",
+  "name": "droply-host",
+  "description": "The Droply Host plugin for Claude: publish static websites from Claude to a live HTTPS link.",
   "owner": {
-    "name": "Droply"
+    "name": "Droply Host",
+    "email": "support@droply.host"
   },
   "plugins": [
     {
-      "name": "droply",
+      "name": "droply-host",
       "source": "./",
-      "description": "Build static sites that publish cleanly and put them live on Droply over MCP."
+      "description": "Build static sites that publish cleanly and put them live on Droply Host over MCP."
     }
   ]
 }
